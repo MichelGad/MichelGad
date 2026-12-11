@@ -1,4 +1,4 @@
-> **🔄 Migrating to Codeberg**: I'm currently migrating my repositories to [Codeberg](https://codeberg.org/MichelGad?tab=repositories). Please check there for the latest versions of my projects.
+> **🔄 Migrated to Codeberg**: I had migrated my repositories to [Codeberg](https://codeberg.org/MichelGad?tab=repositories). Please check there for the latest versions of my projects.
 
 <p align="center">
   <a href="https://MichelGad.codeberg.page">
