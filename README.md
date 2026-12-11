@@ -1,9 +1,5 @@
 > **🔄 Migrating to Codeberg**: I'm currently migrating my repositories to [Codeberg](https://codeberg.org/MichelGad?tab=repositories). Please check there for the latest versions of my projects.
 
-<div align="center">
-  <img height="300" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHM3a3JmNTZ1OWZtODdmYnRtNHYwN3ZkaTJpcmQxOWUwcXdscGV2bCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/F6lTtV2646dMsxyBAs/giphy.gif"  />
-</div>
-
 <p align="center">
   <a href="https://MichelGad.codeberg.page">
     <img src="https://img.shields.io/badge/Website-4285F4?style=flat&logo=google-chrome&logoColor=white" />
